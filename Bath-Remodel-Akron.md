@@ -1,3 +1,3 @@
-We offer expert [Bath Remodel Akron](https://burseconstruction.com/remodeling-services). Burse Construction & Property Management ensures top-quality craftsmanship, transforming your bathroom into a stylish, functional space. Trust us for reliable, efficient, and customized remodeling solutions.
+We offer expert [Bath Remodel Akron](https://www.burseconstruction.com). Burse Construction & Property Management ensures top-quality craftsmanship, transforming your bathroom into a stylish, functional space. Trust us for reliable, efficient, and customized remodeling solutions.
 
-![](https://img1.wsimg.com/isteam/ip/2f050f5c-f810-41a5-a906-51b37066a50b/intan-indiastuti-SufJtmQloUM-unsplash.jpg/:/cr=t:0%25,l:12.5%25,w:75%25,h:100%25/rs=w:365,h:365,cg:true)
+![](https://static.wixstatic.com/media/4454f5_88828adc6de44b0983dd507f0c68a6d3~mv2.jpg/v1/fill/w_456,h_679,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/4454f5_88828adc6de44b0983dd507f0c68a6d3~mv2.jpg)
